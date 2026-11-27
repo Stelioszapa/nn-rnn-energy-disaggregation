@@ -34,13 +34,34 @@ Training setup: MSE loss, up to 50 epochs, early stopping (patience 5, best weig
 
 The full analysis, with plots, is in the [report](report/report_gr.pdf) (in Greek).
 
+## Results (figures)
+
+Sample sequences: total household consumption (blue) vs. coffee machine consumption (red):
+
+<p align="center"><img src="report/figures/sample_sequences.png" width="80%"></p>
+
+Training and validation loss curves for all three models:
+
+<p align="center"><img src="report/figures/training_curves_rnn_lstm_gru.png" width="80%"></p>
+
+RMSE per test sequence for the three architectures:
+
+<p align="center"><img src="report/figures/rmse_per_sequence.png" width="80%"></p>
+
 ## Repository structure
 
 ```
-report/report_gr.pdf   # written report (Greek)
+notebooks/rnn_lstm_gru_energy_disaggregation.ipynb   # full pipeline (Google Colab)
+report/report_gr.pdf                                 # written report (Greek)
+report/figures/                                      # plots referenced above
+requirements.txt
 ```
 
-> The Colab notebook for this assignment will be added to `notebooks/`.
+## How to run
+
+1. Put the dataset files (`Input_Data.txt`, `Output_Data.txt`, `CoffeeMachinemaxAgg.txt`, `CoffeeMachinemaxApp.txt`) in a folder in your Google Drive.
+2. Open the notebook in Google Colab and change the data path in the first cell to that folder.
+3. Run all cells.
 
 ## Authors
 
